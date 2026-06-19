@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>九游 · 简明使用指南与访问提醒</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background: #f2f4f6;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: #1e2b3a;
+      line-height: 1.6;
+      padding: 2rem 1.5rem;
+    }
+    .page-wrap {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    /* hero 区域 */
+    .hero {
+      background: #ffffff;
+      border-radius: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.04), 0 1px 3px rgba(0,0,0,0.02);
+      padding: 2.5rem 2rem 2rem;
+      margin-bottom: 2rem;
+      border: 1px solid #e9ebee;
+    }
+    .hero h1 {
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: #0b1e2e;
+      margin-bottom: 0.75rem;
+    }
+    .hero .sub {
+      font-size: 1rem;
+      color: #567189;
+      background: #f0f3f7;
+      display: inline-block;
+      padding: 0.15rem 0.8rem;
+      border-radius: 30px;
+      margin-bottom: 1.25rem;
+      font-weight: 450;
+    }
+    .hero p {
+      color: #2c4055;
+      max-width: 580px;
+    }
+    /* 卡片通用 */
+    .card-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 18px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.03), 0 1px 2px rgba(0,0,0,0.02);
+      padding: 1.8rem 2rem;
+      border: 1px solid #e6eaef;
+      transition: box-shadow 0.15s;
+    }
+    .card:hover {
+      box-shadow: 0 6px 16px rgba(0,0,0,0.05), 0 2px 6px rgba(0,0,0,0.02);
+    }
+    .card h2 {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: #0b1e2e;
+      margin-bottom: 1rem;
+      border-left: 4px solid #a7bbc8;
+      padding-left: 0.9rem;
+    }
+    .card h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #1e3b4f;
+      margin: 0.9rem 0 0.3rem;
+    }
+    .card ul, .card ol {
+      padding-left: 1.4rem;
+      margin: 0.5rem 0 0.2rem;
+      color: #2c4055;
+    }
+    .card li {
+      margin-bottom: 0.3rem;
+    }
+    .card p {
+      margin-bottom: 0.8rem;
+      color: #2c4055;
+    }
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+    .feature-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem 1.2rem;
+      margin-top: 0.2rem;
+    }
+    .feature-item {
+      background: #f7f9fc;
+      border-radius: 12px;
+      padding: 0.8rem 1rem;
+      border: 1px solid #eef1f5;
+    }
+    .feature-item strong {
+      display: block;
+      font-weight: 600;
+      color: #0e2b3f;
+      margin-bottom: 0.1rem;
+    }
+    .feature-item span {
+      font-size: 0.92rem;
+      color: #435a6d;
+    }
+    .inline-link {
+      color: #1d6b8c;
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.15s;
+    }
+    .inline-link:hover {
+      border-bottom-color: #1d6b8c;
+    }
+    .badge {
+      display: inline-block;
+      background: #e5ecf3;
+      color: #1a3c4f;
+      font-size: 0.75rem;
+      font-weight: 500;
+      padding: 0.1rem 0.7rem;
+      border-radius: 20px;
+      margin-right: 0.3rem;
+    }
+    .faq-item {
+      border-bottom: 1px solid #eef1f5;
+      padding: 0.8rem 0;
+    }
+    .faq-item:last-child {
+      border-bottom: none;
+    }
+    .faq-item strong {
+      display: block;
+      margin-bottom: 0.2rem;
+      color: #1a3b4f;
+    }
+    .faq-item p {
+      margin: 0;
+      font-size: 0.95rem;
+    }
+    .footer-note {
+      text-align: center;
+      margin-top: 2.5rem;
+      font-size: 0.85rem;
+      color: #6d8299;
+      border-top: 1px solid #dce2e9;
+      padding-top: 1.8rem;
+    }
+    @media (max-width: 600px) {
+      body { padding: 1rem; }
+      .hero { padding: 1.5rem 1.2rem; }
+      .card { padding: 1.2rem 1.2rem; }
+      .feature-grid { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="page-wrap">
+
+  <!-- hero 摘要 -->
+  <div class="hero">
+    <div class="sub">简明指南 · 访问提醒</div>
+    <h1>九游：产品说明与使用建议</h1>
+    <p>九游是一个以游戏资讯、社区互动及实用工具为主体的数字平台。页面内容聚焦于如何高效使用、了解其功能边界，并提供克制的访问参考，帮助新用户建立合理预期。</p>
+  </div>
+
+  <!-- 主卡片区 -->
+  <div class="card-grid">
+
+    <!-- 亮点与特性 -->
+    <div class="card">
+      <h2>核心功能与亮点</h2>
+      <div class="feature-grid">
+        <div class="feature-item">
+          <strong>游戏信息聚合</strong>
+          <span>覆盖多个品类的最新动态、版本更新与评测摘要，方便横向对比。</span>
+        </div>
+        <div class="feature-item">
+          <strong>社区讨论模块</strong>
+          <span>设有玩家交流区，可发帖、回复、点赞，内容由用户生成。</span>
+        </div>
+        <div class="feature-item">
+          <strong>工具与查询</strong>
+          <span>部分页面提供攻略库、角色数据库或礼包码索引（需自行甄别时效）。</span>
+        </div>
+        <div class="feature-item">
+          <strong>界面轻量</strong>
+          <span>布局侧重信息层级，无过度动效，加载速度相对稳定。</span>
+        </div>
+      </div>
+      <p style="margin-top: 1rem; font-size: 0.95rem;">以上特点基于公开版本归纳，具体内容以实际使用时的页面表现为准。</p>
+    </div>
+
+    <!-- 使用建议 + 场景 -->
+    <div class="card">
+      <h2>使用场景与建议</h2>
+      <div style="display: flex; flex-wrap: wrap; gap: 0.4rem 0.6rem; margin-bottom: 0.6rem;">
+        <span class="badge">新游调研</span>
+        <span class="badge">版本对比</span>
+        <span class="badge">玩家讨论</span>
+        <span class="badge">攻略参考</span>
+      </div>
+      <ul>
+        <li><strong>信息交叉验证</strong>：建议将平台上的攻略或数据与官方渠道或其他社区对照，减少信息偏差。</li>
+        <li><strong>注意时效范围</strong>：部分活动公告、礼包码或排行榜具有截止日期，使用前可留意页面上的时间标注。</li>
+        <li><strong>社区礼仪</strong>：发帖与回复时遵守平台规则，避免发布违规或未经证实的消息。</li>
+        <li><strong>隐私与安全</strong>：不要在公开帖中泄露个人账号、密码或敏感身份信息。</li>
+      </ul>
+      <p style="margin-top: 0.6rem;">新用户可先浏览导航栏分类，再根据兴趣深入对应板块。</p>
+    </div>
+
+    <!-- 访问说明 + 可信但克制 -->
+    <div class="card">
+      <h2>访问说明与注意事项</h2>
+      <p>本页面仅提供客观描述，不构成任何形式的推荐或担保。访问 <a href="https://zhcn-cn-jiuyou.com" class="inline-link">九游</a> 时，请注意以下事项：</p>
+      <ol>
+        <li>平台内容由运营方及用户共同提供，可能存在延迟或误差，关键决策（如充值、账号交易）请以官方信息为准。</li>
+        <li>部分区域可能需要注册账号才能完整使用（如发帖、收藏），注册时建议使用常用邮箱，并设置独立密码。</li>
+        <li>若遇到页面加载异常或功能不可用，可尝试刷新、切换网络或稍后重试，不一定代表平台永久故障。</li>
+        <li>请自行判断第三方链接或广告内容的安全性，平台不对跳转后的页面负责。</li>
+      </ol>
+      <p style="margin-top: 0.6rem; background: #f4f7fb; padding: 0.6rem 1rem; border-radius: 10px; font-size: 0.93rem;">
+        <strong>提醒</strong>：任何声称“内部渠道”“百分百福利”的信息都需保持警惕，合理管理期望。
+      </p>
+    </div>
+
+    <!-- FAQ 摘要 -->
+    <div class="card">
+      <h2>常见问题摘要</h2>
+      <div class="faq-item">
+        <strong>九游需要付费使用吗？</strong>
+        <p>基础浏览、阅读资讯、社区讨论等功能免费开放；部分增值服务（如去广告、特定标识）可能需要订阅或积分，以实际页面说明为准。</p>
+      </div>
+      <div class="faq-item">
+        <strong>怎样找到特定游戏的专区？</strong>
+        <p>可使用站内搜索框输入游戏名称，或按分类标签（角色扮演、策略、休闲等）逐级筛选。</p>
+      </div>
+      <div class="faq-item">
+        <strong>留言或帖子审核机制？</strong>
+        <p>平台设有自动与人工结合的审核流程，违反社区规范的内容将被隐藏或删除，严重者可能限制账号功能。</p>
+      </div>
+      <div class="faq-item">
+        <strong>移动端适配情况？</strong>
+        <p>页面采用响应式布局，在手机浏览器上可正常阅读与操作，部分复杂交互建议在屏幕宽度较大的设备上使用。</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- 底部 -->
+  <div class="footer-note">
+    本文档仅作为产品功能与使用说明，不构成投资、消费或信任背书。<br>
+    具体界面与规则以 <a href="https://zhcn-cn-jiuyou.com" class="inline-link">九游</a> 实际呈现为准。
+  </div>
+
+</div>
+</body>
+</html>

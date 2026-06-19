@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ardo78lisbe.github.io/zhcn-cn-jiuyou-com-3/sitemap.xml
